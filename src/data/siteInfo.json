@@ -1,0 +1,77 @@
+{
+  "brandName": "Wolf Strong",
+  "tagline": "Vista-se com liberdade, leveza e personalidade, onde quer que seu dia te leve.",
+  "cnpj": "62.903.641/0001-03",
+  "officialStoreUrl": "https://wolfstrong.com.br",
+  "officialPrivacyUrl": "https://wolfstrong.com.br/politica-de-privacidade/",
+  "officialContactUrl": "https://wolfstrong.com.br/contato/",
+  "instagramHandle": "@wolfstrong_moda",
+  "instagramUrl": "https://instagram.com/Wolfstrong_moda",
+  "whatsappNumber": "5521970245071",
+  "whatsappDisplay": "(21) 97024-5071",
+  "whatsappUrl": "https://wa.me/5521970245071",
+  "phoneHref": "tel:+5521970245071",
+  "email": "contatoWolfStrong@gmail.com",
+  "logo": "./assets/brand/logo-wolf.png",
+  "favicon": "./assets/brand/favicon.ico",
+  "banners": {
+    "heroEditorial": "./assets/categories/macaquinhos-conjuntos.webp",
+    "heroSecondary": "./assets/categories/tops.webp",
+    "heroMen": "./assets/categories/camisas-regatas.webp",
+    "editorialSplit": "./assets/banners/editorial-split.webp",
+    "instagram": "./assets/banners/instagram-banner.webp",
+    "faq": "./assets/banners/faq-side.webp"
+  },
+  "paymentBadges": [
+    "./assets/badges/amex.png",
+    "./assets/badges/boleto.png",
+    "./assets/badges/br_aura.png",
+    "./assets/badges/br_discover.png",
+    "./assets/badges/br_elo.png",
+    "./assets/badges/br_hipercard.png",
+    "./assets/badges/diners.png",
+    "./assets/badges/mastercard.png",
+    "./assets/badges/payment-method-types_pix.png",
+    "./assets/badges/visa.png"
+  ],
+  "shippingBadges": [
+    "./assets/badges/api_4190.png",
+    "./assets/badges/api_8257.png"
+  ],
+  "benefits": [
+    {
+      "title": "5% OFF no Pix",
+      "description": "Desconto aplicado automaticamente nas peças no pagamento via Pix"
+    },
+    {
+      "title": "Frete grátis acima de R$30,00",
+      "description": "Condição exibida no carrinho para pedidos elegíveis"
+    },
+    {
+      "title": "Parcelamento sem juros",
+      "description": "Opções sem juros exibidas conforme o valor de cada peça"
+    },
+    {
+      "title": "Troca em até 7 dias",
+      "description": "Solicitação de troca ou devolução em até 7 dias após a compra"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quais são as formas de pagamento aceitas?",
+      "answer": "Na Wolf Strong você pode pagar com cartões de crédito (Visa, Mastercard, Amex, Diners, Elo, Aura, Hipercard e Discover), boleto bancário e Pix com 5% de desconto."
+    },
+    {
+      "question": "Como funciona o frete grátis e o prazo de entrega?",
+      "answer": "Pedidos acima de R$30,00 contam com condição de frete grátis elegível no carrinho. O prazo exato é calculado pelo seu CEP no fechamento do pedido."
+    },
+    {
+      "question": "Posso trocar ou devolver um produto?",
+      "answer": "Sim. Aceitamos trocas e devoluções em até 7 dias após a compra. Para suporte rápido, fale com a nossa equipe pelo WhatsApp (21) 97024-5071."
+    },
+    {
+      "question": "Como confirmo medidas e estoque de uma cor ou tamanho?",
+      "answer": "Em cada peça você visualiza as cores e tamanhos disponíveis no catálogo atual. Para medidas exatas em centímetros ou dúvidas de caimento, adicione ao carrinho ou fale diretamente pelo WhatsApp."
+    }
+  ]
+}

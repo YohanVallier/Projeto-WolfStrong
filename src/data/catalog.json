@@ -1,0 +1,3324 @@
+[
+  {
+    "id": "300029019",
+    "slug": "regata-ribana-premium",
+    "name": "Regata Ribana - Axis",
+    "categorySlug": "camisetas-regatas",
+    "categoryLabel": "Camisas & Regatas",
+    "gender": "masculino",
+    "price": 69.9,
+    "priceFormatted": "R$ 69,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 66.41,
+    "pixPriceFormatted": "R$ 66,41",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/regata-ribana-premium/",
+    "defaultImage": "./assets/products/regata-ribana-premium__img_2667-d78624bca8e37e338b17789371074047-1024-1024.webp",
+    "images": [
+      "./assets/products/regata-ribana-premium__img_2667-d78624bca8e37e338b17789371074047-1024-1024.webp",
+      "./assets/products/regata-ribana-premium__20260711_0049-8b57c33dbe02804b5817916579929318-1024-1024.webp",
+      "./assets/products/regata-ribana-premium__20260711_0203-3e9b5a90fb7deed28817916579915905-1024-1024.webp",
+      "./assets/products/regata-ribana-premium__20260711_0076-bd3164da571b43cac917916579927750-1024-1024.webp",
+      "./assets/products/regata-ribana-premium__20260711_0175-dacc754889f166fa2a17916579924303-1024-1024.webp",
+      "./assets/products/regata-ribana-premium__20260711_0020-b84d2187d814bc573f17916579924360-1024-1024.webp",
+      "./assets/products/regata-ribana-premium__1fc2caec-53f1-424e-ab28-2ca1e325606a-7ea7ca2d0c5d00263917769104612408-1024-1024.webp",
+      "./assets/products/regata-ribana-premium__36c269e2-491d-449b-b4a0-fb3e57a00ed8-d39f9f514fb711a05e17818805939143-1024-1024.webp",
+      "./assets/products/regata-ribana-premium__img_2664-377af4603d82e3eb7817789369086622-1024-1024.webp",
+      "./assets/products/regata-ribana-premium__img_2663-5001cb80ae1ea6fa4017789369086609-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1367681961,
+        "size": "M",
+        "color": "Azul Marinho",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/regata-ribana-premium__img_2667-d78624bca8e37e338b17789371074047-1024-1024.webp"
+      },
+      {
+        "id": 1367681970,
+        "size": "M",
+        "color": "Cinza",
+        "available": true,
+        "stock": 3,
+        "image": "./assets/products/regata-ribana-premium__20260711_0049-8b57c33dbe02804b5817916579929318-1024-1024.webp"
+      },
+      {
+        "id": 1367682986,
+        "size": "M",
+        "color": "Azul Mesclado",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/regata-ribana-premium__20260711_0203-3e9b5a90fb7deed28817916579915905-1024-1024.webp"
+      },
+      {
+        "id": 1368917035,
+        "size": "M",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/regata-ribana-premium__20260711_0076-bd3164da571b43cac917916579927750-1024-1024.webp"
+      },
+      {
+        "id": 1525710218,
+        "size": "M",
+        "color": "Chumbo",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/regata-ribana-premium__20260711_0175-dacc754889f166fa2a17916579924303-1024-1024.webp"
+      },
+      {
+        "id": 1525710219,
+        "size": "M",
+        "color": "Branco",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/regata-ribana-premium__20260711_0020-b84d2187d814bc573f17916579924360-1024-1024.webp"
+      },
+      {
+        "id": 1367681981,
+        "size": "G",
+        "color": "Azul Marinho",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/regata-ribana-premium__img_2667-d78624bca8e37e338b17789371074047-1024-1024.webp"
+      },
+      {
+        "id": 1367681991,
+        "size": "G",
+        "color": "Cinza",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/regata-ribana-premium__1fc2caec-53f1-424e-ab28-2ca1e325606a-7ea7ca2d0c5d00263917769104612408-1024-1024.webp"
+      },
+      {
+        "id": 1367682991,
+        "size": "G",
+        "color": "Azul Mesclado",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/regata-ribana-premium__img_2667-d78624bca8e37e338b17789371074047-1024-1024.webp"
+      },
+      {
+        "id": 1368917045,
+        "size": "G",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/regata-ribana-premium__36c269e2-491d-449b-b4a0-fb3e57a00ed8-d39f9f514fb711a05e17818805939143-1024-1024.webp"
+      },
+      {
+        "id": 1525710220,
+        "size": "G",
+        "color": "Chumbo",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/regata-ribana-premium__img_2664-377af4603d82e3eb7817789369086622-1024-1024.webp"
+      },
+      {
+        "id": 1525710223,
+        "size": "G",
+        "color": "Branco",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/regata-ribana-premium__img_2663-5001cb80ae1ea6fa4017789369086609-1024-1024.webp"
+      },
+      {
+        "id": 1525710225,
+        "size": "GG",
+        "color": "Azul Marinho",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/regata-ribana-premium__img_2667-d78624bca8e37e338b17789371074047-1024-1024.webp"
+      },
+      {
+        "id": 1525710226,
+        "size": "GG",
+        "color": "Cinza",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/regata-ribana-premium__1fc2caec-53f1-424e-ab28-2ca1e325606a-7ea7ca2d0c5d00263917769104612408-1024-1024.webp"
+      },
+      {
+        "id": 1525710227,
+        "size": "GG",
+        "color": "Azul Mesclado",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/regata-ribana-premium__img_2667-d78624bca8e37e338b17789371074047-1024-1024.webp"
+      },
+      {
+        "id": 1525710228,
+        "size": "GG",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/regata-ribana-premium__36c269e2-491d-449b-b4a0-fb3e57a00ed8-d39f9f514fb711a05e17818805939143-1024-1024.webp"
+      },
+      {
+        "id": 1525710230,
+        "size": "GG",
+        "color": "Chumbo",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/regata-ribana-premium__img_2664-377af4603d82e3eb7817789369086622-1024-1024.webp"
+      },
+      {
+        "id": 1525710231,
+        "size": "GG",
+        "color": "Branco",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/regata-ribana-premium__img_2663-5001cb80ae1ea6fa4017789369086609-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Azul Marinho",
+      "Cinza",
+      "Azul Mesclado",
+      "Preto",
+      "Chumbo",
+      "Branco"
+    ],
+    "isFeatured": true,
+    "isOnSale": false,
+    "hasStock": true
+  },
+  {
+    "id": "297799431",
+    "slug": "camiseta-dry-fit-canelada-texturizada",
+    "name": "Camiseta Dry Fit - Pace",
+    "categorySlug": "camisetas-regatas",
+    "categoryLabel": "Camisas & Regatas",
+    "gender": "masculino",
+    "price": 40,
+    "priceFormatted": "R$ 40,00",
+    "compareAtPrice": 60,
+    "compareAtPriceFormatted": "R$ 60,00",
+    "discountPercent": 33,
+    "pixPrice": 38,
+    "pixPriceFormatted": "R$ 38,00",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/camiseta-dry-fit-canelada-texturizada/",
+    "defaultImage": "./assets/products/camiseta-dry-fit-canelada-texturizada__9a2dfd7f-d385-4c6e-95d2-b3c2f625db08-0ac88bf0752dee322217769114291119-1024-1024.webp",
+    "images": [
+      "./assets/products/camiseta-dry-fit-canelada-texturizada__9a2dfd7f-d385-4c6e-95d2-b3c2f625db08-0ac88bf0752dee322217769114291119-1024-1024.webp",
+      "./assets/products/camiseta-dry-fit-canelada-texturizada__img_4022-5cbb3c825d695aea2e17604703369062-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1331901489,
+        "size": "P",
+        "color": "Azul Marinho",
+        "available": true,
+        "stock": 4,
+        "image": "./assets/products/camiseta-dry-fit-canelada-texturizada__9a2dfd7f-d385-4c6e-95d2-b3c2f625db08-0ac88bf0752dee322217769114291119-1024-1024.webp"
+      },
+      {
+        "id": 1331901504,
+        "size": "M",
+        "color": "Azul Marinho",
+        "available": true,
+        "stock": 3,
+        "image": "./assets/products/camiseta-dry-fit-canelada-texturizada__9a2dfd7f-d385-4c6e-95d2-b3c2f625db08-0ac88bf0752dee322217769114291119-1024-1024.webp"
+      },
+      {
+        "id": 1331901515,
+        "size": "G",
+        "color": "Azul Marinho",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/camiseta-dry-fit-canelada-texturizada__9a2dfd7f-d385-4c6e-95d2-b3c2f625db08-0ac88bf0752dee322217769114291119-1024-1024.webp"
+      },
+      {
+        "id": 1331901527,
+        "size": "GG",
+        "color": "Azul Marinho",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camiseta-dry-fit-canelada-texturizada__9a2dfd7f-d385-4c6e-95d2-b3c2f625db08-0ac88bf0752dee322217769114291119-1024-1024.webp"
+      },
+      {
+        "id": 1331901539,
+        "size": "P",
+        "color": "Preto",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/camiseta-dry-fit-canelada-texturizada__img_4022-5cbb3c825d695aea2e17604703369062-1024-1024.webp"
+      },
+      {
+        "id": 1331901551,
+        "size": "M",
+        "color": "Preto",
+        "available": false,
+        "stock": 4,
+        "image": "./assets/products/camiseta-dry-fit-canelada-texturizada__img_4022-5cbb3c825d695aea2e17604703369062-1024-1024.webp"
+      },
+      {
+        "id": 1331901567,
+        "size": "G",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camiseta-dry-fit-canelada-texturizada__img_4022-5cbb3c825d695aea2e17604703369062-1024-1024.webp"
+      },
+      {
+        "id": 1331901578,
+        "size": "GG",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/camiseta-dry-fit-canelada-texturizada__img_4022-5cbb3c825d695aea2e17604703369062-1024-1024.webp"
+      },
+      {
+        "id": 1331902660,
+        "size": "P",
+        "color": "Off White",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/camiseta-dry-fit-canelada-texturizada__9a2dfd7f-d385-4c6e-95d2-b3c2f625db08-0ac88bf0752dee322217769114291119-1024-1024.webp"
+      },
+      {
+        "id": 1331902673,
+        "size": "M",
+        "color": "Off White",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camiseta-dry-fit-canelada-texturizada__9a2dfd7f-d385-4c6e-95d2-b3c2f625db08-0ac88bf0752dee322217769114291119-1024-1024.webp"
+      },
+      {
+        "id": 1331902684,
+        "size": "G",
+        "color": "Off White",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camiseta-dry-fit-canelada-texturizada__9a2dfd7f-d385-4c6e-95d2-b3c2f625db08-0ac88bf0752dee322217769114291119-1024-1024.webp"
+      },
+      {
+        "id": 1331902694,
+        "size": "GG",
+        "color": "Off White",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camiseta-dry-fit-canelada-texturizada__9a2dfd7f-d385-4c6e-95d2-b3c2f625db08-0ac88bf0752dee322217769114291119-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Azul Marinho",
+      "Preto",
+      "Off White"
+    ],
+    "isFeatured": true,
+    "isOnSale": true,
+    "hasStock": true
+  },
+  {
+    "id": "297826140",
+    "slug": "camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre",
+    "name": "Camisa Manga Longa - Rush",
+    "categorySlug": "camisetas-regatas",
+    "categoryLabel": "Camisas & Regatas",
+    "gender": "masculino",
+    "price": 47.5,
+    "priceFormatted": "R$ 47,50",
+    "compareAtPrice": 80,
+    "compareAtPriceFormatted": "R$ 80,00",
+    "discountPercent": 41,
+    "pixPrice": 45.13,
+    "pixPriceFormatted": "R$ 45,13",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre/",
+    "defaultImage": "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0293-43b93295552cb4ab2d17916594783888-1024-1024.webp",
+    "images": [
+      "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0293-43b93295552cb4ab2d17916594783888-1024-1024.webp",
+      "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0271-1bf6fb60592eb9f3f717916594783895-1024-1024.webp",
+      "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0315-00869b20d08245706217916594779619-1024-1024.webp",
+      "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__img_4771-5e35cf427d0f6361ae17818779723338-1024-1024.webp",
+      "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__img_4772-ab25139335ae4851eb17818779722559-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1527330680,
+        "size": "M",
+        "color": "Azul Marinho",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0293-43b93295552cb4ab2d17916594783888-1024-1024.webp"
+      },
+      {
+        "id": 1527330681,
+        "size": "M",
+        "color": "Branco",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0271-1bf6fb60592eb9f3f717916594783895-1024-1024.webp"
+      },
+      {
+        "id": 1527330683,
+        "size": "M",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0315-00869b20d08245706217916594779619-1024-1024.webp"
+      },
+      {
+        "id": 1527330684,
+        "size": "G",
+        "color": "Azul Marinho",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0293-43b93295552cb4ab2d17916594783888-1024-1024.webp"
+      },
+      {
+        "id": 1527330687,
+        "size": "G",
+        "color": "Branco",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0271-1bf6fb60592eb9f3f717916594783895-1024-1024.webp"
+      },
+      {
+        "id": 1527330690,
+        "size": "G",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0315-00869b20d08245706217916594779619-1024-1024.webp"
+      },
+      {
+        "id": 1527330692,
+        "size": "P",
+        "color": "Azul Marinho",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0293-43b93295552cb4ab2d17916594783888-1024-1024.webp"
+      },
+      {
+        "id": 1527330693,
+        "size": "P",
+        "color": "Branco",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0293-43b93295552cb4ab2d17916594783888-1024-1024.webp"
+      },
+      {
+        "id": 1527330695,
+        "size": "P",
+        "color": "Preto",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0315-00869b20d08245706217916594779619-1024-1024.webp"
+      },
+      {
+        "id": 1527330696,
+        "size": "GG",
+        "color": "Azul Marinho",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0293-43b93295552cb4ab2d17916594783888-1024-1024.webp"
+      },
+      {
+        "id": 1527330697,
+        "size": "GG",
+        "color": "Branco",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0271-1bf6fb60592eb9f3f717916594783895-1024-1024.webp"
+      },
+      {
+        "id": 1527330698,
+        "size": "GG",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-manga-longa-com-protecao-uv-protecao-e-conforto-ao-ar-livre__20260711_0315-00869b20d08245706217916594779619-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Azul Marinho",
+      "Branco",
+      "Preto"
+    ],
+    "isFeatured": true,
+    "isOnSale": true,
+    "hasStock": true
+  },
+  {
+    "id": "303022691",
+    "slug": "short-exclusivo-masculino",
+    "name": "Shorts Fit - Sprint",
+    "categorySlug": "shorts-bermudas",
+    "categoryLabel": "Shorts & Bermudas",
+    "gender": "masculino",
+    "price": 64.9,
+    "priceFormatted": "R$ 64,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 61.66,
+    "pixPriceFormatted": "R$ 61,66",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/short-exclusivo-masculino/",
+    "defaultImage": "./assets/products/short-exclusivo-masculino__20260711_0193-f718c610458e43bb1f17916583477261-1024-1024.webp",
+    "images": [
+      "./assets/products/short-exclusivo-masculino__20260711_0193-f718c610458e43bb1f17916583477261-1024-1024.webp",
+      "./assets/products/short-exclusivo-masculino__img_4763-801055c293bf638eb317818771623832-1024-1024.webp",
+      "./assets/products/short-exclusivo-masculino__20260711_0124-93a6d74c40cc1ee76b17916583483275-1024-1024.webp",
+      "./assets/products/short-exclusivo-masculino__20260711_0068-34e18d11db4277f60d17916583482501-1024-1024.webp",
+      "./assets/products/short-exclusivo-masculino__img_4767-666ddc95eaa93517c417818771622329-1024-1024.webp",
+      "./assets/products/short-exclusivo-masculino__img_4768-0977694aced012648717818772528777-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1348606947,
+        "size": "P",
+        "color": "Preto",
+        "available": true,
+        "stock": 4,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0193-f718c610458e43bb1f17916583477261-1024-1024.webp"
+      },
+      {
+        "id": 1348606950,
+        "size": "M",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0193-f718c610458e43bb1f17916583477261-1024-1024.webp"
+      },
+      {
+        "id": 1348606952,
+        "size": "G",
+        "color": "Preto",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0193-f718c610458e43bb1f17916583477261-1024-1024.webp"
+      },
+      {
+        "id": 1348606954,
+        "size": "GG",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/short-exclusivo-masculino__img_4763-801055c293bf638eb317818771623832-1024-1024.webp"
+      },
+      {
+        "id": 1348606957,
+        "size": "P",
+        "color": "Bege",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0193-f718c610458e43bb1f17916583477261-1024-1024.webp"
+      },
+      {
+        "id": 1348606962,
+        "size": "M",
+        "color": "Bege",
+        "available": true,
+        "stock": 4,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0193-f718c610458e43bb1f17916583477261-1024-1024.webp"
+      },
+      {
+        "id": 1348606966,
+        "size": "G",
+        "color": "Bege",
+        "available": true,
+        "stock": 17,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0193-f718c610458e43bb1f17916583477261-1024-1024.webp"
+      },
+      {
+        "id": 1348606971,
+        "size": "GG",
+        "color": "Bege",
+        "available": true,
+        "stock": 8,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0193-f718c610458e43bb1f17916583477261-1024-1024.webp"
+      },
+      {
+        "id": 1348606976,
+        "size": "P",
+        "color": "Cinza",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0124-93a6d74c40cc1ee76b17916583483275-1024-1024.webp"
+      },
+      {
+        "id": 1348606981,
+        "size": "M",
+        "color": "Cinza",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0124-93a6d74c40cc1ee76b17916583483275-1024-1024.webp"
+      },
+      {
+        "id": 1348606985,
+        "size": "G",
+        "color": "Cinza",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0124-93a6d74c40cc1ee76b17916583483275-1024-1024.webp"
+      },
+      {
+        "id": 1348606988,
+        "size": "GG",
+        "color": "Cinza",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0124-93a6d74c40cc1ee76b17916583483275-1024-1024.webp"
+      },
+      {
+        "id": 1348606990,
+        "size": "P",
+        "color": "Azul",
+        "available": true,
+        "stock": 4,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0068-34e18d11db4277f60d17916583482501-1024-1024.webp"
+      },
+      {
+        "id": 1348606994,
+        "size": "M",
+        "color": "Azul",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0068-34e18d11db4277f60d17916583482501-1024-1024.webp"
+      },
+      {
+        "id": 1348606998,
+        "size": "G",
+        "color": "Azul",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0068-34e18d11db4277f60d17916583482501-1024-1024.webp"
+      },
+      {
+        "id": 1348607002,
+        "size": "GG",
+        "color": "Azul",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/short-exclusivo-masculino__20260711_0068-34e18d11db4277f60d17916583482501-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Preto",
+      "Bege",
+      "Cinza",
+      "Azul"
+    ],
+    "isFeatured": true,
+    "isOnSale": false,
+    "hasStock": true
+  },
+  {
+    "id": "308328246",
+    "slug": "macaquinho-lux-colecao-exclusiva",
+    "name": "Macaquinho - Lux",
+    "categorySlug": "conjuntos-macacoes",
+    "categoryLabel": "Conjuntos & Macacões",
+    "gender": "feminino",
+    "price": 149.9,
+    "priceFormatted": "R$ 149,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 142.41,
+    "pixPriceFormatted": "R$ 142,41",
+    "installmentsText": "2 x de R$74,95 sem juros",
+    "officialUrl": "https://wolfstrong.com.br/produtos/macaquinho-lux-colecao-exclusiva/",
+    "defaultImage": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp",
+    "images": [
+      "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp",
+      "./assets/products/macaquinho-lux-colecao-exclusiva__dsc_0059-copia_resultado-9f2b43c77fa06006af17916562266284-1024-1024.webp",
+      "./assets/products/macaquinho-lux-colecao-exclusiva__img_7205-57bf23893244da9f1717854580146390-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1369946532,
+        "size": "P",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1369946533,
+        "size": "P",
+        "color": "Rosa",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1369946534,
+        "size": "P",
+        "color": "Malva (Verde Claro)",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1546099349,
+        "size": "P",
+        "color": "Expresso",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1369946535,
+        "size": "M",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1369946536,
+        "size": "M",
+        "color": "Rosa",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1369946538,
+        "size": "M",
+        "color": "Malva (Verde Claro)",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1546099351,
+        "size": "M",
+        "color": "Expresso",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1369946539,
+        "size": "G",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1369946542,
+        "size": "G",
+        "color": "Rosa",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1369946543,
+        "size": "G",
+        "color": "Malva (Verde Claro)",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1546099352,
+        "size": "G",
+        "color": "Expresso",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1369946545,
+        "size": "GG",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1369946546,
+        "size": "GG",
+        "color": "Rosa",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1369946548,
+        "size": "GG",
+        "color": "Malva (Verde Claro)",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__img_4622-aab13de27d9330c3c617818362835087-1024-1024.webp"
+      },
+      {
+        "id": 1546099354,
+        "size": "GG",
+        "color": "Expresso",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macaquinho-lux-colecao-exclusiva__dsc_0059-copia_resultado-9f2b43c77fa06006af17916562266284-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Preto",
+      "Rosa",
+      "Malva (Verde Claro)",
+      "Expresso"
+    ],
+    "isFeatured": true,
+    "isOnSale": false,
+    "hasStock": true
+  },
+  {
+    "id": "309286740",
+    "slug": "conjunto-legacy",
+    "name": "Conjunto - Legacy",
+    "categorySlug": "conjuntos-macacoes",
+    "categoryLabel": "Conjuntos & Macacões",
+    "gender": "feminino",
+    "price": 179.9,
+    "priceFormatted": "R$ 179,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 170.91,
+    "pixPriceFormatted": "R$ 170,91",
+    "installmentsText": "3 x de R$59,97 sem juros",
+    "officialUrl": "https://wolfstrong.com.br/produtos/conjunto-legacy/",
+    "defaultImage": "./assets/products/conjunto-legacy__untitled-design-4cdc91ac13b087d23717818361595878-1024-1024.webp",
+    "images": [
+      "./assets/products/conjunto-legacy__untitled-design-4cdc91ac13b087d23717818361595878-1024-1024.webp",
+      "./assets/products/conjunto-legacy__untitled-design-9e251cb4da687feb9117818361603598-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1373805034,
+        "size": "P",
+        "color": "Rosa",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-legacy__untitled-design-4cdc91ac13b087d23717818361595878-1024-1024.webp"
+      },
+      {
+        "id": 1373805041,
+        "size": "M",
+        "color": "Rosa",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-legacy__untitled-design-4cdc91ac13b087d23717818361595878-1024-1024.webp"
+      },
+      {
+        "id": 1373805046,
+        "size": "G",
+        "color": "Rosa",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-legacy__untitled-design-4cdc91ac13b087d23717818361595878-1024-1024.webp"
+      },
+      {
+        "id": 1373805054,
+        "size": "GG",
+        "color": "Rosa",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-legacy__untitled-design-4cdc91ac13b087d23717818361595878-1024-1024.webp"
+      },
+      {
+        "id": 1373805061,
+        "size": "P",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/conjunto-legacy__untitled-design-4cdc91ac13b087d23717818361595878-1024-1024.webp"
+      },
+      {
+        "id": 1373805068,
+        "size": "M",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/conjunto-legacy__untitled-design-4cdc91ac13b087d23717818361595878-1024-1024.webp"
+      },
+      {
+        "id": 1373805073,
+        "size": "G",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/conjunto-legacy__untitled-design-4cdc91ac13b087d23717818361595878-1024-1024.webp"
+      },
+      {
+        "id": 1373805077,
+        "size": "GG",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/conjunto-legacy__untitled-design-4cdc91ac13b087d23717818361595878-1024-1024.webp"
+      },
+      {
+        "id": 1373805083,
+        "size": "P",
+        "color": "Azul Claro",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-legacy__untitled-design-4cdc91ac13b087d23717818361595878-1024-1024.webp"
+      },
+      {
+        "id": 1373805089,
+        "size": "M",
+        "color": "Azul Claro",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-legacy__untitled-design-4cdc91ac13b087d23717818361595878-1024-1024.webp"
+      },
+      {
+        "id": 1373805094,
+        "size": "G",
+        "color": "Azul Claro",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/conjunto-legacy__untitled-design-4cdc91ac13b087d23717818361595878-1024-1024.webp"
+      },
+      {
+        "id": 1373805101,
+        "size": "GG",
+        "color": "Azul Claro",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/conjunto-legacy__untitled-design-4cdc91ac13b087d23717818361595878-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Rosa",
+      "Preto",
+      "Azul Claro"
+    ],
+    "isFeatured": true,
+    "isOnSale": false,
+    "hasStock": true
+  },
+  {
+    "id": "351403552",
+    "slug": "macacao-flare-1tugn",
+    "name": "Macacão Flare - Niva",
+    "categorySlug": "conjuntos-macacoes",
+    "categoryLabel": "Conjuntos & Macacões",
+    "gender": "feminino",
+    "price": 269.9,
+    "priceFormatted": "R$ 269,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 256.41,
+    "pixPriceFormatted": "R$ 256,41",
+    "installmentsText": "3 x de R$89,97 sem juros",
+    "officialUrl": "https://wolfstrong.com.br/produtos/macacao-flare-1tugn/",
+    "defaultImage": "./assets/products/macacao-flare-1tugn__untitled-design-f5dff1b4c2e11cf5d717818744779683-1024-1024.webp",
+    "images": [
+      "./assets/products/macacao-flare-1tugn__untitled-design-f5dff1b4c2e11cf5d717818744779683-1024-1024.webp",
+      "./assets/products/macacao-flare-1tugn__untitled-design-ffd3a448cc9a46819d17818744783695-1024-1024.webp",
+      "./assets/products/macacao-flare-1tugn__untitled-design-d00cc18b8f7bd0035817818744780769-1024-1024.webp",
+      "./assets/products/macacao-flare-1tugn__untitled-design-7d549208ab1c093fba17818744788595-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1546042218,
+        "size": "P",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-f5dff1b4c2e11cf5d717818744779683-1024-1024.webp"
+      },
+      {
+        "id": 1546042219,
+        "size": "P",
+        "color": "Bege",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-f5dff1b4c2e11cf5d717818744779683-1024-1024.webp"
+      },
+      {
+        "id": 1546042220,
+        "size": "P",
+        "color": "Azul",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-ffd3a448cc9a46819d17818744783695-1024-1024.webp"
+      },
+      {
+        "id": 1546042221,
+        "size": "P",
+        "color": "Expresso",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-d00cc18b8f7bd0035817818744780769-1024-1024.webp"
+      },
+      {
+        "id": 1546042222,
+        "size": "M",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-f5dff1b4c2e11cf5d717818744779683-1024-1024.webp"
+      },
+      {
+        "id": 1546042223,
+        "size": "M",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-f5dff1b4c2e11cf5d717818744779683-1024-1024.webp"
+      },
+      {
+        "id": 1546042224,
+        "size": "M",
+        "color": "Azul",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-ffd3a448cc9a46819d17818744783695-1024-1024.webp"
+      },
+      {
+        "id": 1546042225,
+        "size": "M",
+        "color": "Expresso",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-d00cc18b8f7bd0035817818744780769-1024-1024.webp"
+      },
+      {
+        "id": 1546042226,
+        "size": "G",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-f5dff1b4c2e11cf5d717818744779683-1024-1024.webp"
+      },
+      {
+        "id": 1546042227,
+        "size": "G",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-f5dff1b4c2e11cf5d717818744779683-1024-1024.webp"
+      },
+      {
+        "id": 1546042228,
+        "size": "G",
+        "color": "Azul",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-ffd3a448cc9a46819d17818744783695-1024-1024.webp"
+      },
+      {
+        "id": 1546042229,
+        "size": "G",
+        "color": "Expresso",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-d00cc18b8f7bd0035817818744780769-1024-1024.webp"
+      },
+      {
+        "id": 1546042230,
+        "size": "GG",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-f5dff1b4c2e11cf5d717818744779683-1024-1024.webp"
+      },
+      {
+        "id": 1546042232,
+        "size": "GG",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-f5dff1b4c2e11cf5d717818744779683-1024-1024.webp"
+      },
+      {
+        "id": 1546042233,
+        "size": "GG",
+        "color": "Azul",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-ffd3a448cc9a46819d17818744783695-1024-1024.webp"
+      },
+      {
+        "id": 1546042234,
+        "size": "GG",
+        "color": "Expresso",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-flare-1tugn__untitled-design-f5dff1b4c2e11cf5d717818744779683-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Preto",
+      "Bege",
+      "Azul",
+      "Expresso"
+    ],
+    "isFeatured": true,
+    "isOnSale": false,
+    "hasStock": true
+  },
+  {
+    "id": "351375188",
+    "slug": "calca-legging-detalhada-bolso-faca-t9jx1",
+    "name": "Calça Legging Detalhada - Sport",
+    "categorySlug": "calcas-leggings",
+    "categoryLabel": "Calças & Leggings",
+    "gender": "feminino",
+    "price": 149.9,
+    "priceFormatted": "R$ 149,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 142.41,
+    "pixPriceFormatted": "R$ 142,41",
+    "installmentsText": "2 x de R$74,95 sem juros",
+    "officialUrl": "https://wolfstrong.com.br/produtos/calca-legging-detalhada-bolso-faca-t9jx1/",
+    "defaultImage": "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__whatsapp-image-2026-06-18-at-23-44-36-3-285176bf5afc98a87017818385164904-1024-1024.webp",
+    "images": [
+      "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__whatsapp-image-2026-06-18-at-23-44-36-3-285176bf5afc98a87017818385164904-1024-1024.webp",
+      "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__dsc_0199-copia_resultado-556bc3d083d017acce17916560801767-1024-1024.webp",
+      "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__whatsapp-image-2026-06-18-at-23-44-36-4-44d2013b2b9df5ba2717818385165109-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1546045424,
+        "size": "P",
+        "color": "Azul",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__whatsapp-image-2026-06-18-at-23-44-36-3-285176bf5afc98a87017818385164904-1024-1024.webp"
+      },
+      {
+        "id": 1546045425,
+        "size": "M",
+        "color": "Azul",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__whatsapp-image-2026-06-18-at-23-44-36-3-285176bf5afc98a87017818385164904-1024-1024.webp"
+      },
+      {
+        "id": 1546045426,
+        "size": "G",
+        "color": "Azul",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__whatsapp-image-2026-06-18-at-23-44-36-3-285176bf5afc98a87017818385164904-1024-1024.webp"
+      },
+      {
+        "id": 1546045427,
+        "size": "GG",
+        "color": "Azul",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__whatsapp-image-2026-06-18-at-23-44-36-3-285176bf5afc98a87017818385164904-1024-1024.webp"
+      },
+      {
+        "id": 1546045428,
+        "size": "P",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__dsc_0199-copia_resultado-556bc3d083d017acce17916560801767-1024-1024.webp"
+      },
+      {
+        "id": 1546045429,
+        "size": "M",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__dsc_0199-copia_resultado-556bc3d083d017acce17916560801767-1024-1024.webp"
+      },
+      {
+        "id": 1546045430,
+        "size": "G",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__dsc_0199-copia_resultado-556bc3d083d017acce17916560801767-1024-1024.webp"
+      },
+      {
+        "id": 1546045431,
+        "size": "GG",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__dsc_0199-copia_resultado-556bc3d083d017acce17916560801767-1024-1024.webp"
+      },
+      {
+        "id": 1616452648,
+        "size": "P",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__whatsapp-image-2026-06-18-at-23-44-36-3-285176bf5afc98a87017818385164904-1024-1024.webp"
+      },
+      {
+        "id": 1616452649,
+        "size": "M",
+        "color": "Bege",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__whatsapp-image-2026-06-18-at-23-44-36-3-285176bf5afc98a87017818385164904-1024-1024.webp"
+      },
+      {
+        "id": 1616452651,
+        "size": "G",
+        "color": "Bege",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__whatsapp-image-2026-06-18-at-23-44-36-3-285176bf5afc98a87017818385164904-1024-1024.webp"
+      },
+      {
+        "id": 1616452653,
+        "size": "GG",
+        "color": "Bege",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/calca-legging-detalhada-bolso-faca-t9jx1__whatsapp-image-2026-06-18-at-23-44-36-3-285176bf5afc98a87017818385164904-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Azul",
+      "Preto",
+      "Bege"
+    ],
+    "isFeatured": true,
+    "isOnSale": false,
+    "hasStock": true
+  },
+  {
+    "id": "351375904",
+    "slug": "blusa-dry-fit-feminino-ghkim",
+    "name": "Blusa AeroDry Fit UV50",
+    "categorySlug": "camisetas-regatas",
+    "categoryLabel": "Camisas & Regatas",
+    "gender": "feminino",
+    "price": 89.9,
+    "priceFormatted": "R$ 89,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 85.41,
+    "pixPriceFormatted": "R$ 85,41",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/blusa-dry-fit-feminino-ghkim/",
+    "defaultImage": "./assets/products/blusa-dry-fit-feminino-ghkim__img_8175-c1d0fa0edc6eb8cba817871795663575-1024-1024.webp",
+    "images": [
+      "./assets/products/blusa-dry-fit-feminino-ghkim__img_8175-c1d0fa0edc6eb8cba817871795663575-1024-1024.webp",
+      "./assets/products/blusa-dry-fit-feminino-ghkim__design-sem-nome-19eac7772886a583c117818781660731-1024-1024.webp",
+      "./assets/products/blusa-dry-fit-feminino-ghkim__whatsapp-image-2026-06-18-at-23-44-38-c3980991c5bf9b771a17818394486482-1024-1024.webp",
+      "./assets/products/blusa-dry-fit-feminino-ghkim__whatsapp-image-2026-06-18-at-23-44-38-3-dbf32f2fd822b4132f17818394256112-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1546080205,
+        "size": "P",
+        "color": "Malva (Verde Claro)",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__img_8175-c1d0fa0edc6eb8cba817871795663575-1024-1024.webp"
+      },
+      {
+        "id": 1546080207,
+        "size": "P",
+        "color": "Branco",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__design-sem-nome-19eac7772886a583c117818781660731-1024-1024.webp"
+      },
+      {
+        "id": 1546080208,
+        "size": "P",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__img_8175-c1d0fa0edc6eb8cba817871795663575-1024-1024.webp"
+      },
+      {
+        "id": 1546080210,
+        "size": "M",
+        "color": "Malva (Verde Claro)",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__img_8175-c1d0fa0edc6eb8cba817871795663575-1024-1024.webp"
+      },
+      {
+        "id": 1546080211,
+        "size": "M",
+        "color": "Branco",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__design-sem-nome-19eac7772886a583c117818781660731-1024-1024.webp"
+      },
+      {
+        "id": 1546080212,
+        "size": "M",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__img_8175-c1d0fa0edc6eb8cba817871795663575-1024-1024.webp"
+      },
+      {
+        "id": 1546080213,
+        "size": "G",
+        "color": "Malva (Verde Claro)",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__whatsapp-image-2026-06-18-at-23-44-38-c3980991c5bf9b771a17818394486482-1024-1024.webp"
+      },
+      {
+        "id": 1546080214,
+        "size": "G",
+        "color": "Branco",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__design-sem-nome-19eac7772886a583c117818781660731-1024-1024.webp"
+      },
+      {
+        "id": 1546080215,
+        "size": "G",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__img_8175-c1d0fa0edc6eb8cba817871795663575-1024-1024.webp"
+      },
+      {
+        "id": 1546080216,
+        "size": "GG",
+        "color": "Malva (Verde Claro)",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__img_8175-c1d0fa0edc6eb8cba817871795663575-1024-1024.webp"
+      },
+      {
+        "id": 1546080217,
+        "size": "GG",
+        "color": "Branco",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__design-sem-nome-19eac7772886a583c117818781660731-1024-1024.webp"
+      },
+      {
+        "id": 1546080218,
+        "size": "GG",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__img_8175-c1d0fa0edc6eb8cba817871795663575-1024-1024.webp"
+      },
+      {
+        "id": 1546080219,
+        "size": "G1",
+        "color": "Malva (Verde Claro)",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__whatsapp-image-2026-06-18-at-23-44-38-3-dbf32f2fd822b4132f17818394256112-1024-1024.webp"
+      },
+      {
+        "id": 1546080220,
+        "size": "G1",
+        "color": "Branco",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__design-sem-nome-19eac7772886a583c117818781660731-1024-1024.webp"
+      },
+      {
+        "id": 1546080221,
+        "size": "G1",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/blusa-dry-fit-feminino-ghkim__img_8175-c1d0fa0edc6eb8cba817871795663575-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "availableColors": [
+      "Malva (Verde Claro)",
+      "Branco",
+      "Preto"
+    ],
+    "isFeatured": true,
+    "isOnSale": false,
+    "hasStock": true
+  },
+  {
+    "id": "351375120",
+    "slug": "top-alca-bordado-aura-fufgs",
+    "name": "Top Alça Bordado - Aura",
+    "categorySlug": "tops",
+    "categoryLabel": "Tops",
+    "gender": "feminino",
+    "price": 97.9,
+    "priceFormatted": "R$ 97,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 93.01,
+    "pixPriceFormatted": "R$ 93,01",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/top-alca-bordado-aura-fufgs/",
+    "defaultImage": "./assets/products/top-alca-bordado-aura-fufgs__gemini_generated_image_otbn98otbn98otbn-e63f9ee53d2a7ec66c17916575159394-1024-1024.webp",
+    "images": [
+      "./assets/products/top-alca-bordado-aura-fufgs__gemini_generated_image_otbn98otbn98otbn-e63f9ee53d2a7ec66c17916575159394-1024-1024.webp",
+      "./assets/products/top-alca-bordado-aura-fufgs__whatsapp-image-2026-06-18-at-23-44-36-1-5a383ad3dfb584333d17818382905546-1024-1024.webp",
+      "./assets/products/top-alca-bordado-aura-fufgs__dsc_0222-copia_resultado-20af0e7b4967a0ba3517916574785942-1024-1024.webp",
+      "./assets/products/top-alca-bordado-aura-fufgs__whatsapp-image-2026-06-18-at-23-44-35-1-5923683130d122d02017818382903090-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1546463329,
+        "size": "P",
+        "color": "Branco",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-aura-fufgs__gemini_generated_image_otbn98otbn98otbn-e63f9ee53d2a7ec66c17916575159394-1024-1024.webp"
+      },
+      {
+        "id": 1546463332,
+        "size": "M",
+        "color": "Branco",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-aura-fufgs__gemini_generated_image_otbn98otbn98otbn-e63f9ee53d2a7ec66c17916575159394-1024-1024.webp"
+      },
+      {
+        "id": 1546463333,
+        "size": "G",
+        "color": "Branco",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-aura-fufgs__gemini_generated_image_otbn98otbn98otbn-e63f9ee53d2a7ec66c17916575159394-1024-1024.webp"
+      },
+      {
+        "id": 1584081893,
+        "size": "GG",
+        "color": "Branco",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/top-alca-bordado-aura-fufgs__gemini_generated_image_otbn98otbn98otbn-e63f9ee53d2a7ec66c17916575159394-1024-1024.webp"
+      },
+      {
+        "id": 1546463335,
+        "size": "P",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-aura-fufgs__whatsapp-image-2026-06-18-at-23-44-36-1-5a383ad3dfb584333d17818382905546-1024-1024.webp"
+      },
+      {
+        "id": 1546463336,
+        "size": "M",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-aura-fufgs__whatsapp-image-2026-06-18-at-23-44-36-1-5a383ad3dfb584333d17818382905546-1024-1024.webp"
+      },
+      {
+        "id": 1546463337,
+        "size": "G",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-aura-fufgs__whatsapp-image-2026-06-18-at-23-44-36-1-5a383ad3dfb584333d17818382905546-1024-1024.webp"
+      },
+      {
+        "id": 1584081894,
+        "size": "GG",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/top-alca-bordado-aura-fufgs__whatsapp-image-2026-06-18-at-23-44-36-1-5a383ad3dfb584333d17818382905546-1024-1024.webp"
+      },
+      {
+        "id": 1580090643,
+        "size": "P",
+        "color": "Expresso",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-aura-fufgs__dsc_0222-copia_resultado-20af0e7b4967a0ba3517916574785942-1024-1024.webp"
+      },
+      {
+        "id": 1580090650,
+        "size": "M",
+        "color": "Expresso",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-aura-fufgs__dsc_0222-copia_resultado-20af0e7b4967a0ba3517916574785942-1024-1024.webp"
+      },
+      {
+        "id": 1580090656,
+        "size": "G",
+        "color": "Expresso",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-aura-fufgs__dsc_0222-copia_resultado-20af0e7b4967a0ba3517916574785942-1024-1024.webp"
+      },
+      {
+        "id": 1584081895,
+        "size": "GG",
+        "color": "Expresso",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-aura-fufgs__dsc_0222-copia_resultado-20af0e7b4967a0ba3517916574785942-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Branco",
+      "Preto",
+      "Expresso"
+    ],
+    "isFeatured": true,
+    "isOnSale": false,
+    "hasStock": true
+  },
+  {
+    "id": "353469918",
+    "slug": "camisa-raglan-hardpro-1l9qe",
+    "name": "Camisa Raglan - HardPro",
+    "categorySlug": "camisetas-regatas",
+    "categoryLabel": "Camisas & Regatas",
+    "gender": "masculino",
+    "price": 74.9,
+    "priceFormatted": "R$ 74,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 71.16,
+    "pixPriceFormatted": "R$ 71,16",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/camisa-raglan-hardpro-1l9qe/",
+    "defaultImage": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp",
+    "images": [
+      "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp",
+      "./assets/products/camisa-raglan-hardpro-1l9qe__whatsapp-image-2026-07-01-at-15-04-48-4777db19248330169717829314775999-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1552325948,
+        "size": "P",
+        "color": "Preto",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      },
+      {
+        "id": 1552325950,
+        "size": "P",
+        "color": "Branco",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__whatsapp-image-2026-07-01-at-15-04-48-4777db19248330169717829314775999-1024-1024.webp"
+      },
+      {
+        "id": 1589310433,
+        "size": "P",
+        "color": "Azul Claro",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      },
+      {
+        "id": 1589558333,
+        "size": "P",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      },
+      {
+        "id": 1552325952,
+        "size": "M",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      },
+      {
+        "id": 1552325953,
+        "size": "M",
+        "color": "Branco",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__whatsapp-image-2026-07-01-at-15-04-48-4777db19248330169717829314775999-1024-1024.webp"
+      },
+      {
+        "id": 1589310435,
+        "size": "M",
+        "color": "Azul Claro",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      },
+      {
+        "id": 1589558335,
+        "size": "M",
+        "color": "Bege",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      },
+      {
+        "id": 1552325954,
+        "size": "G",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      },
+      {
+        "id": 1552325956,
+        "size": "G",
+        "color": "Branco",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__whatsapp-image-2026-07-01-at-15-04-48-4777db19248330169717829314775999-1024-1024.webp"
+      },
+      {
+        "id": 1589310438,
+        "size": "G",
+        "color": "Azul Claro",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      },
+      {
+        "id": 1589558336,
+        "size": "G",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      },
+      {
+        "id": 1552325957,
+        "size": "XG",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      },
+      {
+        "id": 1552325958,
+        "size": "XG",
+        "color": "Branco",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__whatsapp-image-2026-07-01-at-15-04-48-4777db19248330169717829314775999-1024-1024.webp"
+      },
+      {
+        "id": 1589310442,
+        "size": "XG",
+        "color": "Azul Claro",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      },
+      {
+        "id": 1589558338,
+        "size": "XG",
+        "color": "Bege",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      },
+      {
+        "id": 1552325959,
+        "size": "GG",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      },
+      {
+        "id": 1552325962,
+        "size": "GG",
+        "color": "Branco",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__whatsapp-image-2026-07-01-at-15-04-48-4777db19248330169717829314775999-1024-1024.webp"
+      },
+      {
+        "id": 1589310444,
+        "size": "GG",
+        "color": "Azul Claro",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      },
+      {
+        "id": 1589558339,
+        "size": "GG",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/camisa-raglan-hardpro-1l9qe__chatgpt-image-1-de-jul-de-2026-16_22_39-3153d5bb60dce14d6617829339195195-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "XG"
+    ],
+    "availableColors": [
+      "Preto",
+      "Branco",
+      "Azul Claro",
+      "Bege"
+    ],
+    "isFeatured": true,
+    "isOnSale": false,
+    "hasStock": true
+  },
+  {
+    "id": "351375707",
+    "slug": "macacao-legging-vitta-1xtkw",
+    "name": "Macacão Legging - Vitta",
+    "categorySlug": "conjuntos-macacoes",
+    "categoryLabel": "Conjuntos & Macacões",
+    "gender": "feminino",
+    "price": 209.9,
+    "priceFormatted": "R$ 209,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 199.41,
+    "pixPriceFormatted": "R$ 199,41",
+    "installmentsText": "3 x de R$69,97 sem juros",
+    "officialUrl": "https://wolfstrong.com.br/produtos/macacao-legging-vitta-1xtkw/",
+    "defaultImage": "./assets/products/macacao-legging-vitta-1xtkw__img_8009-8ca1f959d24406aa7417871795002796-1024-1024.webp",
+    "images": [
+      "./assets/products/macacao-legging-vitta-1xtkw__img_8009-8ca1f959d24406aa7417871795002796-1024-1024.webp",
+      "./assets/products/macacao-legging-vitta-1xtkw__img_8031-1287a4022eb0433c2317871795006600-1024-1024.webp",
+      "./assets/products/macacao-legging-vitta-1xtkw__dsc_0163-copia_resultado-0a89c6345560646a0017916558153219-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1546085785,
+        "size": "G",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__img_8031-1287a4022eb0433c2317871795006600-1024-1024.webp"
+      },
+      {
+        "id": 1589563487,
+        "size": "G",
+        "color": "Expresso",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__img_8009-8ca1f959d24406aa7417871795002796-1024-1024.webp"
+      },
+      {
+        "id": 1589563489,
+        "size": "G",
+        "color": "Azul Marinho",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__dsc_0163-copia_resultado-0a89c6345560646a0017916558153219-1024-1024.webp"
+      },
+      {
+        "id": 1589563490,
+        "size": "G",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__img_8009-8ca1f959d24406aa7417871795002796-1024-1024.webp"
+      },
+      {
+        "id": 1546085786,
+        "size": "P",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__img_8031-1287a4022eb0433c2317871795006600-1024-1024.webp"
+      },
+      {
+        "id": 1589563491,
+        "size": "P",
+        "color": "Expresso",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__img_8009-8ca1f959d24406aa7417871795002796-1024-1024.webp"
+      },
+      {
+        "id": 1589563492,
+        "size": "P",
+        "color": "Azul Marinho",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__dsc_0163-copia_resultado-0a89c6345560646a0017916558153219-1024-1024.webp"
+      },
+      {
+        "id": 1589563494,
+        "size": "P",
+        "color": "Bege",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__img_8009-8ca1f959d24406aa7417871795002796-1024-1024.webp"
+      },
+      {
+        "id": 1546085787,
+        "size": "M",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__img_8031-1287a4022eb0433c2317871795006600-1024-1024.webp"
+      },
+      {
+        "id": 1589563495,
+        "size": "M",
+        "color": "Expresso",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__img_8009-8ca1f959d24406aa7417871795002796-1024-1024.webp"
+      },
+      {
+        "id": 1589563496,
+        "size": "M",
+        "color": "Azul Marinho",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__dsc_0163-copia_resultado-0a89c6345560646a0017916558153219-1024-1024.webp"
+      },
+      {
+        "id": 1589563497,
+        "size": "M",
+        "color": "Bege",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__img_8009-8ca1f959d24406aa7417871795002796-1024-1024.webp"
+      },
+      {
+        "id": 1546085788,
+        "size": "GG",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__img_8031-1287a4022eb0433c2317871795006600-1024-1024.webp"
+      },
+      {
+        "id": 1589563498,
+        "size": "GG",
+        "color": "Expresso",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__img_8009-8ca1f959d24406aa7417871795002796-1024-1024.webp"
+      },
+      {
+        "id": 1589563499,
+        "size": "GG",
+        "color": "Azul Marinho",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__dsc_0163-copia_resultado-0a89c6345560646a0017916558153219-1024-1024.webp"
+      },
+      {
+        "id": 1589563500,
+        "size": "GG",
+        "color": "Bege",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/macacao-legging-vitta-1xtkw__img_8031-1287a4022eb0433c2317871795006600-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Preto",
+      "Expresso",
+      "Azul Marinho",
+      "Bege"
+    ],
+    "isFeatured": true,
+    "isOnSale": false,
+    "hasStock": true
+  },
+  {
+    "id": "301239822",
+    "slug": "shorts-fitness-feminino-wolf-strong-preto",
+    "name": "Bermuda Fitness - Move",
+    "categorySlug": "shorts-bermudas",
+    "categoryLabel": "Shorts & Bermudas",
+    "gender": "feminino",
+    "price": 69.9,
+    "priceFormatted": "R$ 69,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 66.41,
+    "pixPriceFormatted": "R$ 66,41",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/shorts-fitness-feminino-wolf-strong-preto/",
+    "defaultImage": "./assets/products/shorts-fitness-feminino-wolf-strong-preto__7b7fb246-4ad0-423d-9486-302877e357f0-a4d5af24e17bb3d5e417608034844992-1024-1024.webp",
+    "images": [
+      "./assets/products/shorts-fitness-feminino-wolf-strong-preto__7b7fb246-4ad0-423d-9486-302877e357f0-a4d5af24e17bb3d5e417608034844992-1024-1024.webp",
+      "./assets/products/shorts-fitness-feminino-wolf-strong-preto__untitled-design-76945150f81463c78117818365206496-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1342323760,
+        "size": "P",
+        "color": "Padrão da foto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/shorts-fitness-feminino-wolf-strong-preto__7b7fb246-4ad0-423d-9486-302877e357f0-a4d5af24e17bb3d5e417608034844992-1024-1024.webp"
+      },
+      {
+        "id": 1342323776,
+        "size": "M",
+        "color": "Padrão da foto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/shorts-fitness-feminino-wolf-strong-preto__7b7fb246-4ad0-423d-9486-302877e357f0-a4d5af24e17bb3d5e417608034844992-1024-1024.webp"
+      },
+      {
+        "id": 1342323790,
+        "size": "G",
+        "color": "Padrão da foto",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/shorts-fitness-feminino-wolf-strong-preto__7b7fb246-4ad0-423d-9486-302877e357f0-a4d5af24e17bb3d5e417608034844992-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G"
+    ],
+    "availableColors": [
+      "Padrão da foto"
+    ],
+    "isFeatured": true,
+    "isOnSale": false,
+    "hasStock": true
+  },
+  {
+    "id": "351373552",
+    "slug": "jaqueta-uv50-118zd",
+    "name": "Jaqueta UV50 - Rise",
+    "categorySlug": "camisetas-regatas",
+    "categoryLabel": "Camisas & Regatas",
+    "gender": "feminino",
+    "price": 179.9,
+    "priceFormatted": "R$ 179,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 170.91,
+    "pixPriceFormatted": "R$ 170,91",
+    "installmentsText": "3 x de R$59,97 sem juros",
+    "officialUrl": "https://wolfstrong.com.br/produtos/jaqueta-uv50-118zd/",
+    "defaultImage": "./assets/products/jaqueta-uv50-118zd__img_8354-ae37b5e8505ed7680217871796300697-1024-1024.webp",
+    "images": [
+      "./assets/products/jaqueta-uv50-118zd__img_8354-ae37b5e8505ed7680217871796300697-1024-1024.webp",
+      "./assets/products/jaqueta-uv50-118zd__img_fd3bcc56-8025de2e3b1593500d17818368404805-1024-1024.webp",
+      "./assets/products/jaqueta-uv50-118zd__untitled-design-b6224d40ac8fba7fb717818368422528-1024-1024.webp",
+      "./assets/products/jaqueta-uv50-118zd__img_4637-75f053f92bcb49a6e217853590432567-1024-1024.webp",
+      "./assets/products/jaqueta-uv50-118zd__img_8176-39bf62be9a69a49fd917871796297769-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1546458257,
+        "size": "P",
+        "color": "Malva (Verde Claro)",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/jaqueta-uv50-118zd__img_8354-ae37b5e8505ed7680217871796300697-1024-1024.webp"
+      },
+      {
+        "id": 1546458258,
+        "size": "M",
+        "color": "Malva (Verde Claro)",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/jaqueta-uv50-118zd__img_8354-ae37b5e8505ed7680217871796300697-1024-1024.webp"
+      },
+      {
+        "id": 1546458259,
+        "size": "G",
+        "color": "Malva (Verde Claro)",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/jaqueta-uv50-118zd__img_8354-ae37b5e8505ed7680217871796300697-1024-1024.webp"
+      },
+      {
+        "id": 1567713886,
+        "size": "GG",
+        "color": "Malva (Verde Claro)",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/jaqueta-uv50-118zd__img_8354-ae37b5e8505ed7680217871796300697-1024-1024.webp"
+      },
+      {
+        "id": 1546458260,
+        "size": "P",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/jaqueta-uv50-118zd__img_fd3bcc56-8025de2e3b1593500d17818368404805-1024-1024.webp"
+      },
+      {
+        "id": 1546458261,
+        "size": "M",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/jaqueta-uv50-118zd__img_fd3bcc56-8025de2e3b1593500d17818368404805-1024-1024.webp"
+      },
+      {
+        "id": 1546458262,
+        "size": "G",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/jaqueta-uv50-118zd__img_fd3bcc56-8025de2e3b1593500d17818368404805-1024-1024.webp"
+      },
+      {
+        "id": 1567713887,
+        "size": "GG",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/jaqueta-uv50-118zd__img_8354-ae37b5e8505ed7680217871796300697-1024-1024.webp"
+      },
+      {
+        "id": 1546666099,
+        "size": "P",
+        "color": "Rosa",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/jaqueta-uv50-118zd__untitled-design-b6224d40ac8fba7fb717818368422528-1024-1024.webp"
+      },
+      {
+        "id": 1546666100,
+        "size": "M",
+        "color": "Rosa",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/jaqueta-uv50-118zd__untitled-design-b6224d40ac8fba7fb717818368422528-1024-1024.webp"
+      },
+      {
+        "id": 1546666101,
+        "size": "G",
+        "color": "Rosa",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/jaqueta-uv50-118zd__untitled-design-b6224d40ac8fba7fb717818368422528-1024-1024.webp"
+      },
+      {
+        "id": 1567713888,
+        "size": "GG",
+        "color": "Rosa",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/jaqueta-uv50-118zd__img_8354-ae37b5e8505ed7680217871796300697-1024-1024.webp"
+      },
+      {
+        "id": 1567713889,
+        "size": "P",
+        "color": "Branco",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/jaqueta-uv50-118zd__img_4637-75f053f92bcb49a6e217853590432567-1024-1024.webp"
+      },
+      {
+        "id": 1567713890,
+        "size": "M",
+        "color": "Branco",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/jaqueta-uv50-118zd__img_4637-75f053f92bcb49a6e217853590432567-1024-1024.webp"
+      },
+      {
+        "id": 1567713891,
+        "size": "G",
+        "color": "Branco",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/jaqueta-uv50-118zd__img_4637-75f053f92bcb49a6e217853590432567-1024-1024.webp"
+      },
+      {
+        "id": 1567713893,
+        "size": "GG",
+        "color": "Branco",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/jaqueta-uv50-118zd__img_4637-75f053f92bcb49a6e217853590432567-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Malva (Verde Claro)",
+      "Preto",
+      "Rosa",
+      "Branco"
+    ],
+    "isFeatured": true,
+    "isOnSale": false,
+    "hasStock": true
+  },
+  {
+    "id": "358578980",
+    "slug": "faixa-wolf-strong-9njfn",
+    "name": "Faixa Wolf Strong",
+    "categorySlug": "acessorios",
+    "categoryLabel": "Acessórios",
+    "gender": "unissex",
+    "price": 17.9,
+    "priceFormatted": "R$ 17,90",
+    "compareAtPrice": 25,
+    "compareAtPriceFormatted": "R$ 25,00",
+    "discountPercent": 28,
+    "pixPrice": 17.01,
+    "pixPriceFormatted": "R$ 17,01",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/faixa-wolf-strong-9njfn/",
+    "defaultImage": "./assets/products/faixa-wolf-strong-9njfn__untitled-design-a4bb700fbb68a1651817854560850709-1024-1024.webp",
+    "images": [
+      "./assets/products/faixa-wolf-strong-9njfn__untitled-design-a4bb700fbb68a1651817854560850709-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1568492962,
+        "size": "Único",
+        "color": "Bege",
+        "available": true,
+        "stock": 3,
+        "image": "./assets/products/faixa-wolf-strong-9njfn__untitled-design-a4bb700fbb68a1651817854560850709-1024-1024.webp"
+      },
+      {
+        "id": 1568492964,
+        "size": "Único",
+        "color": "Branco",
+        "available": true,
+        "stock": 5,
+        "image": "./assets/products/faixa-wolf-strong-9njfn__untitled-design-a4bb700fbb68a1651817854560850709-1024-1024.webp"
+      },
+      {
+        "id": 1568492966,
+        "size": "Único",
+        "color": "Preto",
+        "available": true,
+        "stock": 6,
+        "image": "./assets/products/faixa-wolf-strong-9njfn__untitled-design-a4bb700fbb68a1651817854560850709-1024-1024.webp"
+      },
+      {
+        "id": 1568492967,
+        "size": "Único",
+        "color": "Azul Marinho",
+        "available": true,
+        "stock": 5,
+        "image": "./assets/products/faixa-wolf-strong-9njfn__untitled-design-a4bb700fbb68a1651817854560850709-1024-1024.webp"
+      },
+      {
+        "id": 1568492968,
+        "size": "Único",
+        "color": "Expresso",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/faixa-wolf-strong-9njfn__untitled-design-a4bb700fbb68a1651817854560850709-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "Único"
+    ],
+    "availableColors": [
+      "Bege",
+      "Branco",
+      "Preto",
+      "Azul Marinho",
+      "Expresso"
+    ],
+    "isFeatured": true,
+    "isOnSale": true,
+    "hasStock": true
+  },
+  {
+    "id": "360336546",
+    "slug": "bermuda-fit-pulse-1bkyk",
+    "name": "Bermuda Fit - Pulse",
+    "categorySlug": "shorts-bermudas",
+    "categoryLabel": "Shorts & Bermudas",
+    "gender": "feminino",
+    "price": 85,
+    "priceFormatted": "R$ 85,00",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 80.75,
+    "pixPriceFormatted": "R$ 80,75",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/bermuda-fit-pulse-1bkyk/",
+    "defaultImage": "./assets/products/bermuda-fit-pulse-1bkyk__whatsapp-image-2026-08-10-at-23-35-37-c2d8054e4308d136d617864160371066-1024-1024.webp",
+    "images": [
+      "./assets/products/bermuda-fit-pulse-1bkyk__whatsapp-image-2026-08-10-at-23-35-37-c2d8054e4308d136d617864160371066-1024-1024.webp",
+      "./assets/products/bermuda-fit-pulse-1bkyk__whatsapp-image-2026-08-10-at-23-35-37-1-7d55eca7af54c11fe517864160370886-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1574593389,
+        "size": "P",
+        "color": "Padrão da foto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/bermuda-fit-pulse-1bkyk__whatsapp-image-2026-08-10-at-23-35-37-c2d8054e4308d136d617864160371066-1024-1024.webp"
+      },
+      {
+        "id": 1574593390,
+        "size": "G",
+        "color": "Padrão da foto",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/bermuda-fit-pulse-1bkyk__whatsapp-image-2026-08-10-at-23-35-37-c2d8054e4308d136d617864160371066-1024-1024.webp"
+      },
+      {
+        "id": 1574593391,
+        "size": "M",
+        "color": "Padrão da foto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/bermuda-fit-pulse-1bkyk__whatsapp-image-2026-08-10-at-23-35-37-c2d8054e4308d136d617864160371066-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G"
+    ],
+    "availableColors": [
+      "Padrão da foto"
+    ],
+    "isFeatured": true,
+    "isOnSale": false,
+    "hasStock": true
+  },
+  {
+    "id": "344490973",
+    "slug": "camiseta-masculina-soft-smhv9",
+    "name": "Camisa Soft - Lux",
+    "categorySlug": "camisetas-regatas",
+    "categoryLabel": "Camisas & Regatas",
+    "gender": "masculino",
+    "price": 109.9,
+    "priceFormatted": "R$ 109,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 104.41,
+    "pixPriceFormatted": "R$ 104,41",
+    "installmentsText": "2 x de R$54,95 sem juros",
+    "officialUrl": "https://wolfstrong.com.br/produtos/camiseta-masculina-soft-smhv9/",
+    "defaultImage": "./assets/products/camiseta-masculina-soft-smhv9__img_2655-e8b718113b4f5a2efd17789361155907-1024-1024.webp",
+    "images": [
+      "./assets/products/camiseta-masculina-soft-smhv9__img_2655-e8b718113b4f5a2efd17789361155907-1024-1024.webp",
+      "./assets/products/camiseta-masculina-soft-smhv9__img_2657-5ddd5cb138dd9d975617789361156160-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1525706502,
+        "size": "M",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camiseta-masculina-soft-smhv9__img_2655-e8b718113b4f5a2efd17789361155907-1024-1024.webp"
+      },
+      {
+        "id": 1525706503,
+        "size": "P",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camiseta-masculina-soft-smhv9__img_2655-e8b718113b4f5a2efd17789361155907-1024-1024.webp"
+      },
+      {
+        "id": 1525706504,
+        "size": "G",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/camiseta-masculina-soft-smhv9__img_2655-e8b718113b4f5a2efd17789361155907-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G"
+    ],
+    "availableColors": [
+      "Preto"
+    ],
+    "isFeatured": true,
+    "isOnSale": false,
+    "hasStock": false
+  },
+  {
+    "id": "310360475",
+    "slug": "top-alca-cruzada",
+    "name": "Top Cropped - Crux",
+    "categorySlug": "tops",
+    "categoryLabel": "Tops",
+    "gender": "feminino",
+    "price": 47.9,
+    "priceFormatted": "R$ 47,90",
+    "compareAtPrice": 74.9,
+    "compareAtPriceFormatted": "R$ 74,90",
+    "discountPercent": 36,
+    "pixPrice": 45.51,
+    "pixPriceFormatted": "R$ 45,51",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/top-alca-cruzada/",
+    "defaultImage": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp",
+    "images": [
+      "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp",
+      "./assets/products/top-alca-cruzada__untitled-design-6ec9600b36086b874217818362163470-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1377601159,
+        "size": "G",
+        "color": "Preto",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1377601161,
+        "size": "M",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1377601164,
+        "size": "P",
+        "color": "Preto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1377601166,
+        "size": "GG",
+        "color": "Preto",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1568477984,
+        "size": "G",
+        "color": "Branco",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1568477985,
+        "size": "M",
+        "color": "Branco",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1568477986,
+        "size": "P",
+        "color": "Branco",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1568477987,
+        "size": "GG",
+        "color": "Branco",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1568477989,
+        "size": "G",
+        "color": "Vermelho",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1568477990,
+        "size": "M",
+        "color": "Vermelho",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1568477991,
+        "size": "P",
+        "color": "Vermelho",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1568477992,
+        "size": "GG",
+        "color": "Vermelho",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1616451418,
+        "size": "G",
+        "color": "Marrom",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1616451422,
+        "size": "M",
+        "color": "Marrom",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1616451424,
+        "size": "P",
+        "color": "Marrom",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      },
+      {
+        "id": 1616451427,
+        "size": "GG",
+        "color": "Marrom",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/top-alca-cruzada__img_8362-a6adf93dfef43b151417871796730820-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Preto",
+      "Branco",
+      "Vermelho",
+      "Marrom"
+    ],
+    "isFeatured": false,
+    "isOnSale": true,
+    "hasStock": true
+  },
+  {
+    "id": "351376058",
+    "slug": "shorts-fit-aero-1gbn1",
+    "name": "Shorts Dupla Tela - Track",
+    "categorySlug": "shorts-bermudas",
+    "categoryLabel": "Shorts & Bermudas",
+    "gender": "feminino",
+    "price": 50,
+    "priceFormatted": "R$ 50,00",
+    "compareAtPrice": 79.9,
+    "compareAtPriceFormatted": "R$ 79,90",
+    "discountPercent": 37,
+    "pixPrice": 47.5,
+    "pixPriceFormatted": "R$ 47,50",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/shorts-fit-aero-1gbn1/",
+    "defaultImage": "./assets/products/shorts-fit-aero-1gbn1__whatsapp-image-2026-06-18-at-23-44-37-4-540e5762d954a9c81f17818395483651-1024-1024.webp",
+    "images": [
+      "./assets/products/shorts-fit-aero-1gbn1__whatsapp-image-2026-06-18-at-23-44-37-4-540e5762d954a9c81f17818395483651-1024-1024.webp",
+      "./assets/products/shorts-fit-aero-1gbn1__whatsapp-image-2026-06-18-at-23-44-35-2-6db2a00def8ed8106e17818395485740-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1546083342,
+        "size": "P",
+        "color": "Pink",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/shorts-fit-aero-1gbn1__whatsapp-image-2026-06-18-at-23-44-37-4-540e5762d954a9c81f17818395483651-1024-1024.webp"
+      },
+      {
+        "id": 1546083343,
+        "size": "M",
+        "color": "Pink",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/shorts-fit-aero-1gbn1__whatsapp-image-2026-06-18-at-23-44-37-4-540e5762d954a9c81f17818395483651-1024-1024.webp"
+      },
+      {
+        "id": 1546083345,
+        "size": "G",
+        "color": "Pink",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/shorts-fit-aero-1gbn1__whatsapp-image-2026-06-18-at-23-44-37-4-540e5762d954a9c81f17818395483651-1024-1024.webp"
+      },
+      {
+        "id": 1546083347,
+        "size": "GG",
+        "color": "Pink",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/shorts-fit-aero-1gbn1__whatsapp-image-2026-06-18-at-23-44-37-4-540e5762d954a9c81f17818395483651-1024-1024.webp"
+      },
+      {
+        "id": 1546083349,
+        "size": "P",
+        "color": "Bege",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/shorts-fit-aero-1gbn1__whatsapp-image-2026-06-18-at-23-44-37-4-540e5762d954a9c81f17818395483651-1024-1024.webp"
+      },
+      {
+        "id": 1546083350,
+        "size": "M",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/shorts-fit-aero-1gbn1__whatsapp-image-2026-06-18-at-23-44-37-4-540e5762d954a9c81f17818395483651-1024-1024.webp"
+      },
+      {
+        "id": 1546083352,
+        "size": "G",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/shorts-fit-aero-1gbn1__whatsapp-image-2026-06-18-at-23-44-37-4-540e5762d954a9c81f17818395483651-1024-1024.webp"
+      },
+      {
+        "id": 1546083354,
+        "size": "GG",
+        "color": "Bege",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/shorts-fit-aero-1gbn1__whatsapp-image-2026-06-18-at-23-44-37-4-540e5762d954a9c81f17818395483651-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Pink",
+      "Bege"
+    ],
+    "isFeatured": false,
+    "isOnSale": true,
+    "hasStock": true
+  },
+  {
+    "id": "351375456",
+    "slug": "top-alca-bordado-fresh-131gc",
+    "name": "Top Cropped - Fresh",
+    "categorySlug": "tops",
+    "categoryLabel": "Tops",
+    "gender": "feminino",
+    "price": 97.9,
+    "priceFormatted": "R$ 97,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 93.01,
+    "pixPriceFormatted": "R$ 93,01",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/top-alca-bordado-fresh-131gc/",
+    "defaultImage": "./assets/products/top-alca-bordado-fresh-131gc__whatsapp-image-2026-06-18-at-23-44-39-2-6017d3844e014c746217818389616103-1024-1024.webp",
+    "images": [
+      "./assets/products/top-alca-bordado-fresh-131gc__whatsapp-image-2026-06-18-at-23-44-39-2-6017d3844e014c746217818389616103-1024-1024.webp",
+      "./assets/products/top-alca-bordado-fresh-131gc__whatsapp-image-2026-06-18-at-23-44-38-2-96bfc2828b61eb757d17818389613809-1024-1024.webp",
+      "./assets/products/top-alca-bordado-fresh-131gc__img_57de527e-f548c9e595b949786217818753328916-1024-1024.webp",
+      "./assets/products/top-alca-bordado-fresh-131gc__img_6dae6566-c8fff0941d5660526417818753359508-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1546048328,
+        "size": "M",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-fresh-131gc__whatsapp-image-2026-06-18-at-23-44-39-2-6017d3844e014c746217818389616103-1024-1024.webp"
+      },
+      {
+        "id": 1546048329,
+        "size": "G",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-fresh-131gc__whatsapp-image-2026-06-18-at-23-44-38-2-96bfc2828b61eb757d17818389613809-1024-1024.webp"
+      },
+      {
+        "id": 1546048330,
+        "size": "GG",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-fresh-131gc__whatsapp-image-2026-06-18-at-23-44-39-2-6017d3844e014c746217818389616103-1024-1024.webp"
+      },
+      {
+        "id": 1589568094,
+        "size": "P",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-fresh-131gc__whatsapp-image-2026-06-18-at-23-44-39-2-6017d3844e014c746217818389616103-1024-1024.webp"
+      },
+      {
+        "id": 1546048331,
+        "size": "M",
+        "color": "Branco",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-fresh-131gc__img_57de527e-f548c9e595b949786217818753328916-1024-1024.webp"
+      },
+      {
+        "id": 1546048332,
+        "size": "G",
+        "color": "Branco",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-fresh-131gc__img_6dae6566-c8fff0941d5660526417818753359508-1024-1024.webp"
+      },
+      {
+        "id": 1546048334,
+        "size": "GG",
+        "color": "Branco",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-fresh-131gc__img_57de527e-f548c9e595b949786217818753328916-1024-1024.webp"
+      },
+      {
+        "id": 1589568095,
+        "size": "P",
+        "color": "Branco",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-alca-bordado-fresh-131gc__whatsapp-image-2026-06-18-at-23-44-39-2-6017d3844e014c746217818389616103-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Preto",
+      "Branco"
+    ],
+    "isFeatured": false,
+    "isOnSale": false,
+    "hasStock": true
+  },
+  {
+    "id": "296627044",
+    "slug": "conjunto-luna-top-1-em-vendas-top-e-short",
+    "name": "Conjunto - Luna",
+    "categorySlug": "conjuntos-macacoes",
+    "categoryLabel": "Conjuntos & Macacões",
+    "gender": "feminino",
+    "price": 80,
+    "priceFormatted": "R$ 80,00",
+    "compareAtPrice": 147.9,
+    "compareAtPriceFormatted": "R$ 147,90",
+    "discountPercent": 46,
+    "pixPrice": 76,
+    "pixPriceFormatted": "R$ 76,00",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/conjunto-luna-top-1-em-vendas-top-e-short/",
+    "defaultImage": "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__design-sem-nome-676d2b9c37ab14350117818781049349-1024-1024.webp",
+    "images": [
+      "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__design-sem-nome-676d2b9c37ab14350117818781049349-1024-1024.webp",
+      "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__dsc_0967-8f8b4f1bf97d14239417612633253819-1024-1024.webp",
+      "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__img_6330-1c5ce8d9526008333a17641663939427-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1369943902,
+        "size": "P",
+        "color": "Malva",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__design-sem-nome-676d2b9c37ab14350117818781049349-1024-1024.webp"
+      },
+      {
+        "id": 1369943904,
+        "size": "P",
+        "color": "Rosa",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__design-sem-nome-676d2b9c37ab14350117818781049349-1024-1024.webp"
+      },
+      {
+        "id": 1369943907,
+        "size": "P",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__dsc_0967-8f8b4f1bf97d14239417612633253819-1024-1024.webp"
+      },
+      {
+        "id": 1369943912,
+        "size": "M",
+        "color": "Malva",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__design-sem-nome-676d2b9c37ab14350117818781049349-1024-1024.webp"
+      },
+      {
+        "id": 1369943917,
+        "size": "M",
+        "color": "Rosa",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__design-sem-nome-676d2b9c37ab14350117818781049349-1024-1024.webp"
+      },
+      {
+        "id": 1369943920,
+        "size": "M",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__dsc_0967-8f8b4f1bf97d14239417612633253819-1024-1024.webp"
+      },
+      {
+        "id": 1616474506,
+        "size": "G",
+        "color": "Malva",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__design-sem-nome-676d2b9c37ab14350117818781049349-1024-1024.webp"
+      },
+      {
+        "id": 1616474507,
+        "size": "G",
+        "color": "Rosa",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__design-sem-nome-676d2b9c37ab14350117818781049349-1024-1024.webp"
+      },
+      {
+        "id": 1616474508,
+        "size": "G",
+        "color": "Bege",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__img_6330-1c5ce8d9526008333a17641663939427-1024-1024.webp"
+      },
+      {
+        "id": 1369943924,
+        "size": "GG",
+        "color": "Malva",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__design-sem-nome-676d2b9c37ab14350117818781049349-1024-1024.webp"
+      },
+      {
+        "id": 1369943927,
+        "size": "GG",
+        "color": "Rosa",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__design-sem-nome-676d2b9c37ab14350117818781049349-1024-1024.webp"
+      },
+      {
+        "id": 1369943928,
+        "size": "GG",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-luna-top-1-em-vendas-top-e-short__dsc_0967-8f8b4f1bf97d14239417612633253819-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "availableColors": [
+      "Malva",
+      "Rosa",
+      "Bege"
+    ],
+    "isFeatured": false,
+    "isOnSale": true,
+    "hasStock": true
+  },
+  {
+    "id": "297809111",
+    "slug": "top-cropped-alca-c-bojo",
+    "name": "Top Cropped - Lira",
+    "categorySlug": "tops",
+    "categoryLabel": "Tops",
+    "gender": "feminino",
+    "price": 40,
+    "priceFormatted": "R$ 40,00",
+    "compareAtPrice": 75,
+    "compareAtPriceFormatted": "R$ 75,00",
+    "discountPercent": 47,
+    "pixPrice": 38,
+    "pixPriceFormatted": "R$ 38,00",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/top-cropped-alca-c-bojo/",
+    "defaultImage": "./assets/products/top-cropped-alca-c-bojo__design-sem-nome-49e79d487301b30c1717818367218270-1024-1024.webp",
+    "images": [
+      "./assets/products/top-cropped-alca-c-bojo__design-sem-nome-49e79d487301b30c1717818367218270-1024-1024.webp",
+      "./assets/products/top-cropped-alca-c-bojo__design-sem-nome-adc127ef146f12ad5317634344955786-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1337877020,
+        "size": "P",
+        "color": "Padrão da foto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-cropped-alca-c-bojo__design-sem-nome-49e79d487301b30c1717818367218270-1024-1024.webp"
+      },
+      {
+        "id": 1337877021,
+        "size": "M",
+        "color": "Padrão da foto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/top-cropped-alca-c-bojo__design-sem-nome-49e79d487301b30c1717818367218270-1024-1024.webp"
+      },
+      {
+        "id": 1337877024,
+        "size": "G",
+        "color": "Padrão da foto",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/top-cropped-alca-c-bojo__design-sem-nome-49e79d487301b30c1717818367218270-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G"
+    ],
+    "availableColors": [
+      "Padrão da foto"
+    ],
+    "isFeatured": false,
+    "isOnSale": true,
+    "hasStock": true
+  },
+  {
+    "id": "297814841",
+    "slug": "shorts-saia-summer",
+    "name": "Shorts Saia - Summer",
+    "categorySlug": "shorts-bermudas",
+    "categoryLabel": "Shorts & Bermudas",
+    "gender": "feminino",
+    "price": 47.9,
+    "priceFormatted": "R$ 47,90",
+    "compareAtPrice": 80,
+    "compareAtPriceFormatted": "R$ 80,00",
+    "discountPercent": 40,
+    "pixPrice": 45.51,
+    "pixPriceFormatted": "R$ 45,51",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/shorts-saia-summer/",
+    "defaultImage": "./assets/products/shorts-saia-summer__untitled-design-e27494b263c009f7f717634343613552-1024-1024.webp",
+    "images": [
+      "./assets/products/shorts-saia-summer__untitled-design-e27494b263c009f7f717634343613552-1024-1024.webp",
+      "./assets/products/shorts-saia-summer__untitled-design-8bbbae4c756e8a660817634343607249-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1338564202,
+        "size": "P",
+        "color": "Padrão da foto",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/shorts-saia-summer__untitled-design-e27494b263c009f7f717634343613552-1024-1024.webp"
+      },
+      {
+        "id": 1338564211,
+        "size": "M",
+        "color": "Padrão da foto",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/shorts-saia-summer__untitled-design-e27494b263c009f7f717634343613552-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M"
+    ],
+    "availableColors": [
+      "Padrão da foto"
+    ],
+    "isFeatured": false,
+    "isOnSale": true,
+    "hasStock": true
+  },
+  {
+    "id": "301292980",
+    "slug": "top-croped-preto",
+    "name": "Top Cropped - Bris",
+    "categorySlug": "tops",
+    "categoryLabel": "Tops",
+    "gender": "feminino",
+    "price": 37.8,
+    "priceFormatted": "R$ 37,80",
+    "compareAtPrice": 69.9,
+    "compareAtPriceFormatted": "R$ 69,90",
+    "discountPercent": 46,
+    "pixPrice": 35.91,
+    "pixPriceFormatted": "R$ 35,91",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/top-croped-preto/",
+    "defaultImage": "./assets/products/top-croped-preto__untitled-design-03cb97f9b69d7009ed17818363249864-1024-1024.webp",
+    "images": [
+      "./assets/products/top-croped-preto__untitled-design-03cb97f9b69d7009ed17818363249864-1024-1024.webp",
+      "./assets/products/top-croped-preto__untitled-design-54b0370f03541f381b17818363252696-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1342536315,
+        "size": "P",
+        "color": "Padrão da foto",
+        "available": true,
+        "stock": 3,
+        "image": "./assets/products/top-croped-preto__untitled-design-03cb97f9b69d7009ed17818363249864-1024-1024.webp"
+      },
+      {
+        "id": 1342536317,
+        "size": "M",
+        "color": "Padrão da foto",
+        "available": true,
+        "stock": 3,
+        "image": "./assets/products/top-croped-preto__untitled-design-03cb97f9b69d7009ed17818363249864-1024-1024.webp"
+      },
+      {
+        "id": 1342536320,
+        "size": "G",
+        "color": "Padrão da foto",
+        "available": true,
+        "stock": 3,
+        "image": "./assets/products/top-croped-preto__untitled-design-03cb97f9b69d7009ed17818363249864-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G"
+    ],
+    "availableColors": [
+      "Padrão da foto"
+    ],
+    "isFeatured": false,
+    "isOnSale": true,
+    "hasStock": true
+  },
+  {
+    "id": "301241826",
+    "slug": "conjunto-lis-cor-preta",
+    "name": "Conjunto - Lis",
+    "categorySlug": "conjuntos-macacoes",
+    "categoryLabel": "Conjuntos & Macacões",
+    "gender": "feminino",
+    "price": 80.9,
+    "priceFormatted": "R$ 80,90",
+    "compareAtPrice": 157.9,
+    "compareAtPriceFormatted": "R$ 157,90",
+    "discountPercent": 49,
+    "pixPrice": 76.86,
+    "pixPriceFormatted": "R$ 76,86",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/conjunto-lis-cor-preta/",
+    "defaultImage": "./assets/products/conjunto-lis-cor-preta__untitled-design-c681274d35e9c2cc2017818363722631-1024-1024.webp",
+    "images": [
+      "./assets/products/conjunto-lis-cor-preta__untitled-design-c681274d35e9c2cc2017818363722631-1024-1024.webp",
+      "./assets/products/conjunto-lis-cor-preta__untitled-design-61ff68785a5f64fb6d17818363721018-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1545885776,
+        "size": "P",
+        "color": "Preto",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/conjunto-lis-cor-preta__untitled-design-c681274d35e9c2cc2017818363722631-1024-1024.webp"
+      },
+      {
+        "id": 1545885777,
+        "size": "P",
+        "color": "Bege",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/conjunto-lis-cor-preta__untitled-design-c681274d35e9c2cc2017818363722631-1024-1024.webp"
+      },
+      {
+        "id": 1545885778,
+        "size": "M",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/conjunto-lis-cor-preta__untitled-design-c681274d35e9c2cc2017818363722631-1024-1024.webp"
+      },
+      {
+        "id": 1545885780,
+        "size": "M",
+        "color": "Bege",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/conjunto-lis-cor-preta__untitled-design-c681274d35e9c2cc2017818363722631-1024-1024.webp"
+      },
+      {
+        "id": 1545885781,
+        "size": "G",
+        "color": "Preto",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/conjunto-lis-cor-preta__untitled-design-c681274d35e9c2cc2017818363722631-1024-1024.webp"
+      },
+      {
+        "id": 1545885782,
+        "size": "G",
+        "color": "Bege",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/conjunto-lis-cor-preta__untitled-design-c681274d35e9c2cc2017818363722631-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G"
+    ],
+    "availableColors": [
+      "Preto",
+      "Bege"
+    ],
+    "isFeatured": false,
+    "isOnSale": true,
+    "hasStock": true
+  },
+  {
+    "id": "300044182",
+    "slug": "top-cropped-alca-c-bojo-removivel-preto",
+    "name": "Top Cropped - Flow",
+    "categorySlug": "tops",
+    "categoryLabel": "Tops",
+    "gender": "feminino",
+    "price": 40,
+    "priceFormatted": "R$ 40,00",
+    "compareAtPrice": 69.9,
+    "compareAtPriceFormatted": "R$ 69,90",
+    "discountPercent": 43,
+    "pixPrice": 38,
+    "pixPriceFormatted": "R$ 38,00",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/top-cropped-alca-c-bojo-removivel-preto/",
+    "defaultImage": "./assets/products/top-cropped-alca-c-bojo-removivel-preto__untitled-design-74d156beeb6be96c1d17818365698837-1024-1024.webp",
+    "images": [
+      "./assets/products/top-cropped-alca-c-bojo-removivel-preto__untitled-design-74d156beeb6be96c1d17818365698837-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1545886189,
+        "size": "P",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-cropped-alca-c-bojo-removivel-preto__untitled-design-74d156beeb6be96c1d17818365698837-1024-1024.webp"
+      },
+      {
+        "id": 1545886190,
+        "size": "P",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-cropped-alca-c-bojo-removivel-preto__untitled-design-74d156beeb6be96c1d17818365698837-1024-1024.webp"
+      },
+      {
+        "id": 1545886191,
+        "size": "M",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-cropped-alca-c-bojo-removivel-preto__untitled-design-74d156beeb6be96c1d17818365698837-1024-1024.webp"
+      },
+      {
+        "id": 1545886192,
+        "size": "M",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-cropped-alca-c-bojo-removivel-preto__untitled-design-74d156beeb6be96c1d17818365698837-1024-1024.webp"
+      },
+      {
+        "id": 1545886193,
+        "size": "G",
+        "color": "Bege",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-cropped-alca-c-bojo-removivel-preto__untitled-design-74d156beeb6be96c1d17818365698837-1024-1024.webp"
+      },
+      {
+        "id": 1545886194,
+        "size": "G",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/top-cropped-alca-c-bojo-removivel-preto__untitled-design-74d156beeb6be96c1d17818365698837-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G"
+    ],
+    "availableColors": [
+      "Bege",
+      "Preto"
+    ],
+    "isFeatured": false,
+    "isOnSale": true,
+    "hasStock": true
+  },
+  {
+    "id": "297812194",
+    "slug": "calca-legging-aerobic",
+    "name": "Calça Legging - Aero",
+    "categorySlug": "calcas-leggings",
+    "categoryLabel": "Calças & Leggings",
+    "gender": "feminino",
+    "price": 74.9,
+    "priceFormatted": "R$ 74,90",
+    "compareAtPrice": 119.9,
+    "compareAtPriceFormatted": "R$ 119,90",
+    "discountPercent": 38,
+    "pixPrice": 71.16,
+    "pixPriceFormatted": "R$ 71,16",
+    "installmentsText": null,
+    "officialUrl": "https://wolfstrong.com.br/produtos/calca-legging-aerobic/",
+    "defaultImage": "./assets/products/calca-legging-aerobic__design-sem-nome-ce58029f7382c97c7917818366736553-1024-1024.webp",
+    "images": [
+      "./assets/products/calca-legging-aerobic__design-sem-nome-ce58029f7382c97c7917818366736553-1024-1024.webp",
+      "./assets/products/calca-legging-aerobic__untitled-design-40dce46de23303cb3f17818366751477-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1589564983,
+        "size": "P",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/calca-legging-aerobic__design-sem-nome-ce58029f7382c97c7917818366736553-1024-1024.webp"
+      },
+      {
+        "id": 1589564986,
+        "size": "M",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/calca-legging-aerobic__design-sem-nome-ce58029f7382c97c7917818366736553-1024-1024.webp"
+      },
+      {
+        "id": 1589564993,
+        "size": "G",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/calca-legging-aerobic__design-sem-nome-ce58029f7382c97c7917818366736553-1024-1024.webp"
+      },
+      {
+        "id": 1589565003,
+        "size": "GG",
+        "color": "Preto",
+        "available": true,
+        "stock": 2,
+        "image": "./assets/products/calca-legging-aerobic__design-sem-nome-ce58029f7382c97c7917818366736553-1024-1024.webp"
+      },
+      {
+        "id": 1589565013,
+        "size": "G1",
+        "color": "Preto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/calca-legging-aerobic__design-sem-nome-ce58029f7382c97c7917818366736553-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "availableColors": [
+      "Preto"
+    ],
+    "isFeatured": false,
+    "isOnSale": true,
+    "hasStock": true
+  },
+  {
+    "id": "354293600",
+    "slug": "calca-jogging-1gm15",
+    "name": "Calça Jogging",
+    "categorySlug": "calcas-leggings",
+    "categoryLabel": "Calças & Leggings",
+    "gender": "feminino",
+    "price": 129.9,
+    "priceFormatted": "R$ 129,90",
+    "compareAtPrice": null,
+    "compareAtPriceFormatted": null,
+    "discountPercent": 0,
+    "pixPrice": 123.41,
+    "pixPriceFormatted": "R$ 123,41",
+    "installmentsText": "2 x de R$64,95 sem juros",
+    "officialUrl": "https://wolfstrong.com.br/produtos/calca-jogging-1gm15/",
+    "defaultImage": "./assets/products/calca-jogging-1gm15__whatsapp-image-2026-06-18-at-23-44-35-6ab5300cc88bcec8ae17833818016268-1024-1024.webp",
+    "images": [
+      "./assets/products/calca-jogging-1gm15__whatsapp-image-2026-06-18-at-23-44-35-6ab5300cc88bcec8ae17833818016268-1024-1024.webp"
+    ],
+    "variants": [
+      {
+        "id": 1554991621,
+        "size": "P",
+        "color": "Padrão da foto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/calca-jogging-1gm15__whatsapp-image-2026-06-18-at-23-44-35-6ab5300cc88bcec8ae17833818016268-1024-1024.webp"
+      },
+      {
+        "id": 1554991622,
+        "size": "M",
+        "color": "Padrão da foto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/calca-jogging-1gm15__whatsapp-image-2026-06-18-at-23-44-35-6ab5300cc88bcec8ae17833818016268-1024-1024.webp"
+      },
+      {
+        "id": 1554991623,
+        "size": "G",
+        "color": "Padrão da foto",
+        "available": false,
+        "stock": 0,
+        "image": "./assets/products/calca-jogging-1gm15__whatsapp-image-2026-06-18-at-23-44-35-6ab5300cc88bcec8ae17833818016268-1024-1024.webp"
+      },
+      {
+        "id": 1616479094,
+        "size": "GG",
+        "color": "Padrão da foto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/calca-jogging-1gm15__whatsapp-image-2026-06-18-at-23-44-35-6ab5300cc88bcec8ae17833818016268-1024-1024.webp"
+      },
+      {
+        "id": 1616479096,
+        "size": "G1",
+        "color": "Padrão da foto",
+        "available": true,
+        "stock": 1,
+        "image": "./assets/products/calca-jogging-1gm15__whatsapp-image-2026-06-18-at-23-44-35-6ab5300cc88bcec8ae17833818016268-1024-1024.webp"
+      }
+    ],
+    "availableSizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "G1"
+    ],
+    "availableColors": [
+      "Padrão da foto"
+    ],
+    "isFeatured": false,
+    "isOnSale": false,
+    "hasStock": true
+  }
+]

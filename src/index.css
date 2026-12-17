@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Public Sans', system-ui, -apple-system, sans-serif;
+    background-color: #FFFFFF;
+    color: #000000;
+  }
+
+  body {
+    margin: 0;
+    background-color: #FFFFFF;
+    color: #000000;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Sofia Sans Extra Condensed', sans-serif;
+  }
+}
+
+/* Custom thin architectural scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F2F4F7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #BFBFBF;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0B2553;
+}
+
+/* Hide scrollbar on horizontal carousel tracks while preserving smooth scroll */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes slideProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-slide-progress {
+  transform-origin: left center;
+  animation-name: slideProgress;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}

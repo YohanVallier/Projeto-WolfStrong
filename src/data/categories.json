@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "tops",
+    "label": "Tops",
+    "description": "Sustentação, modelagem firme e respirabilidade para treino pesado.",
+    "image": "./assets/categories/tops.webp",
+    "officialUrl": "https://wolfstrong.com.br/top/"
+  },
+  {
+    "slug": "camisetas-regatas",
+    "label": "Camisas & Regatas",
+    "description": "Dry fit, manga longa UV50, regatas e jaquetas de alta mobilidade.",
+    "image": "./assets/categories/camisas-regatas.webp",
+    "officialUrl": "https://wolfstrong.com.br/camisetas-esportivas/"
+  },
+  {
+    "slug": "conjuntos-macacoes",
+    "label": "Conjuntos & Macacões",
+    "description": "Peças únicas e combos coordenados com caimento impecável.",
+    "image": "./assets/categories/macaquinhos-conjuntos.webp",
+    "officialUrl": "https://wolfstrong.com.br/conjuntos/"
+  },
+  {
+    "slug": "calcas-leggings",
+    "label": "Calças & Leggings",
+    "description": "Cintura alta, recortes anatômicos e conforto do treino ao dia a dia.",
+    "image": "./assets/categories/leggings.webp",
+    "officialUrl": "https://wolfstrong.com.br/calca/"
+  },
+  {
+    "slug": "shorts-bermudas",
+    "label": "Shorts & Bermudas",
+    "description": "Modelos masculinos, bermudas compressivas e shorts-saia.",
+    "image": "./assets/products/short-exclusivo-masculino__20260711_0193-f718c610458e43bb1f17916583477261-1024-1024.webp",
+    "officialUrl": "https://wolfstrong.com.br/shorts-esportivos/"
+  },
+  {
+    "slug": "acessorios",
+    "label": "Acessórios",
+    "description": "Faixa esportiva Wolf Strong para manter o foco em qualquer série.",
+    "image": "./assets/products/faixa-wolf-strong-9njfn__untitled-design-a4bb700fbb68a1651817854560850709-1024-1024.webp",
+    "officialUrl": "https://wolfstrong.com.br/acessorio/"
+  }
+]
